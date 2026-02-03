@@ -1,0 +1,7 @@
+{
+  "name": "NEXUS AVR Studio",
+  "description": "High-performance 4K WebGL music visualization studio with Hybrid Core (Deterministic FFT + Gemini AI).",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
